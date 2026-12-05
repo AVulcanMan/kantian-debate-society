@@ -1,0 +1,46 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kantian-debate-society",
+  "main": "src/index.ts",
+  "keep_vars": true,
+  "compatibility_date": "2026-08-29",
+  "compatibility_flags": ["nodejs_compat_v2"],
+  "ai": {
+    "binding": "AI"
+  },
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/tabroom/*", "/__health"]
+  },
+  "d1_databases": [
+    {
+      "binding": "KDS_DB",
+      "database_name": "kantian-debate-society",
+      "database_id": "c4e89807-d2ab-4bb2-a7d1-d27217c82ded",
+      "migrations_dir": "../migrations"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "GENERATION_CACHE",
+      "id": "7132cc3c41124d23b809c38668ac5bab"
+    },
+    {
+      "binding": "EVIDENCE_CACHE",
+      "id": "6e2ad48316414bebbf8758b96ee2aae6"
+    }
+  ],
+  "vars": {
+    "APP_ENV": "production",
+    "DISABLE_PAID_PROVIDERS": "true",
+    "PROMPT_VERSION": "resources-v1",
+    "GLOBAL_DAILY_GENERATION_LIMIT": "10",
+    "AI_MODEL": "@cf/zai-org/glm-4.7-flash"
+  },
+  "observability": {
+    "enabled": false
+  }
+}
+

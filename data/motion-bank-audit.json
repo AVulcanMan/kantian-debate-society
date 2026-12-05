@@ -1,0 +1,61 @@
+{
+  "records": 46759,
+  "uniqueMotions": 43277,
+  "nekotabRecords": 36898,
+  "formats": [
+    {
+      "format": "BP",
+      "motions": 19973
+    },
+    {
+      "format": "Asians/Australs",
+      "motions": 11960
+    },
+    {
+      "format": "US Parliamentary",
+      "motions": 9622
+    },
+    {
+      "format": "World Schools",
+      "motions": 1881
+    },
+    {
+      "format": "Lincoln-Douglas",
+      "motions": 131
+    },
+    {
+      "format": "Unspecified",
+      "motions": 108
+    },
+    {
+      "format": "Public Forum",
+      "motions": 104
+    },
+    {
+      "format": "CP",
+      "motions": 69
+    },
+    {
+      "format": "Australs",
+      "motions": 56
+    },
+    {
+      "format": "CNDF",
+      "motions": 31
+    },
+    {
+      "format": "Policy",
+      "motions": 26
+    },
+    {
+      "format": "2v2",
+      "motions": 19
+    },
+    {
+      "format": "Big Questions",
+      "motions": 1
+    }
+  ],
+  "retrievedAt": "2026-09-11T02:50:41.796Z",
+  "sourceExpected": 36898
+}

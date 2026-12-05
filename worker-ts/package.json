@@ -1,0 +1,21 @@
+{
+  "name": "kantian-debate-society-worker",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "build:library": "node scripts/build-static-library.mjs",
+    "deploy": "wrangler deploy",
+    "test": "vitest run",
+    "dev:local": "node scripts/local-preview.mjs",
+    "typegen": "wrangler types",
+    "import:nekotab": "node scripts/import-nekotab.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260830.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11",
+    "wrangler": "^4.127.1"
+  }
+}

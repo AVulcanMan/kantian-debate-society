@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Kantian Debate Society — reason, inquiry, and disputation.">
+  <title>Kantian Debate Society</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/practice.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="#home"><span>Kantian Debate Society</span><small>Reason. Inquiry. Disputation.</small></a>
+      <nav aria-label="Primary navigation">
+        <a href="#home">Home</a><a href="#library">Motion library</a><a href="#resources">Prep room</a>
+        <a href="#theory">Learn theory</a><a href="#drills">Practice studio</a><a href="#caselist">Evidence lab</a><a href="#tabroom">My Rounds</a>
+    </nav>
+  </header>
+  <div id="notice" class="notice" role="status" hidden></div>
+  <main id="main-content">
+    <section id="home" class="hero panel">
+      <p class="eyebrow">Kantian Debate Society</p>
+      <h1>Debate practice.</h1>
+        <p class="lede">Practice theory, rebuttals, kritiks, articulation, and evidence use with realistic round scenarios.</p>
+      <div class="actions"><a class="button" href="#drills">Start practicing</a><a class="button secondary" href="#library">Browse the library</a></div>
+    </section>
+
+    <section id="library" class="panel library-panel" aria-labelledby="library-heading">
+      <div class="section-head library-heading-row">
+        <div>
+          <h2 id="library-heading">Motion Library</h2>
+          <p class="section-intro">Search, save, or send a motion to the Prep Room.</p>
+        </div>
+      </div>
+      <form id="library-form" class="library-controls" role="search">
+        <div class="library-search-row">
+          <label class="library-query-label" for="library-query">Search the library</label>
+          <div class="library-query-wrap">
+            <input id="library-query" maxlength="120" autocomplete="off" placeholder="Search motions, tournaments, topics…">
+            <button class="button" type="submit">Search</button>
+          </div>
+        </div>
+        <fieldset class="library-collection">
+          <legend>Source</legend><label class="collection-option"><input type="radio" name="library-kind" value="all" checked> <span><strong>All motions</strong><small>Every source</small></span></label>
+          <label class="collection-option"><input type="radio" name="library-kind" value="resolution"> <span><strong>Parli resolutions</strong><small>Tournament records</small></span></label>
+          <label class="collection-option"><input type="radio" name="library-kind" value="topic"> <span><strong>NekoTab archive</strong><small>International formats</small></span></label>
+        </fieldset>
+        <div id="library-topic-filters" class="library-filter-grid" aria-label="Topic filters" hidden>
+          <label>Format<select id="library-topic-type"><option value="">Any type</option></select></label>
+          <label>Topic<select id="library-category"><option value="">Any topic</option></select></label><label>Year<select id="library-year"><option value="">Any year</option></select></label>
+        </div>
+        <div id="library-resolution-filters" class="library-filter-grid" aria-label="Resolution filters">
+          <label>Type<select id="library-resolution-type"><option value="">Any type</option></select></label>
+          <label>Season<select id="library-season"><option value="">Any season</option></select></label>
+          <label>Tournament<select id="library-tournament"><option value="">Any tournament</option></select></label>
+          <label>Region<select id="library-region"><option value="">Any region</option></select></label>
+        </div>
+
+        <div class="library-control-footer">
+          <label class="sort-control">Sort<select id="library-sort"><option value="newest">Newest season / year</option><option value="oldest">Oldest season / year</option><option value="alphabetical">Title A–Z</option></select></label>
+          <button id="library-clear" class="button quiet" type="button">Clear filters</button>
+        </div>
+      </form>
+      <aside class="library-sources" aria-label="Library source links">
+        <p><strong>Source archives</strong> <a href="https://nekotab.app/motions/" target="_blank" rel="noopener noreferrer">NekoTab motion bank (external)</a> <a href="https://www.parliamentarydebate.org/resolution-tags" target="_blank" rel="noopener noreferrer">Official NPDL resolution tags</a> <a href="https://www.parliamentarydebate.org/topics" target="_blank" rel="noopener noreferrer">Official NPDL topics</a> <button id="library-npdl-shortcut" class="button quiet" type="button">NPDL tournaments</button></p>
+      </aside>
+      <div id="library-status" class="library-status" role="status" aria-live="polite"></div>
+      <div id="library-results" class="cards library-results" aria-live="polite" aria-busy="true"></div>
+      <div class="library-more-row"><button id="library-load-more" class="button secondary" type="button" hidden>Load more records</button></div>
+      <section class="library-shortlist" aria-labelledby="library-shortlist-heading">
+        <div class="shortlist-heading">
+          <div><h3 id="library-shortlist-heading">Shortlist</h3></div>
+          <button id="library-clear-saved" class="button quiet" type="button">Clear saved</button>
+        </div>
+        <p class="muted small">Saved locally.</p>
+        <div id="library-saved-results" class="cards"><p class="muted">No saved motions yet.</p></div>
+      </section>
+    </section>
+
+    <section id="resources" class="panel route-resources" aria-labelledby="resources-heading">
+      <div class="section-head"><div><h2 id="resources-heading">Prep Room</h2></div><span id="quota" class="pill">Saved locally</span></div>
+      <div class="card" style="margin-bottom:28px">
+        <h3>Motion &amp; prep generation</h3>
+        <p>Saved results are reused before new generation.</p>
+        <form id="gen-form" class="form-grid">
+          <label>Generate<select id="gen-kind"><option value="motion">Motion set</option><option value="round_set">Parliamentary round set</option><option value="ld_framework">LD frameworks</option><option value="pf_brief">PF brief</option><option value="bill">Congress bill</option><option value="resolution">Congress resolution</option></select></label>
+          <label>Count<input id="gen-count" type="number" min="1" max="10" value="3"></label>
+          <label class="wide">Theme or resolution<textarea id="gen-theme" rows="3" maxlength="4096" required placeholder="A theme for new motions, or an exact resolution for a brief"></textarea></label>
+          <label class="check"><input id="gen-fresh" type="checkbox"> Request a new version (uses the shared allowance)</label>
+          <button class="button" type="submit">Find or generate</button>
+        </form>
+        <p id="gen-quota" role="status">Motions need no account. Other formats may require access.</p>
+        <pre id="gen-output" class="output" aria-live="polite">Matching saved results are reused.</pre>
+        <div id="gen-recent" class="cards" aria-label="Generated results saved in this browser"></div>
+      </div>      <p class="section-intro">Build both sides, identify the main clash, and save your notes locally.</p>
+      <form id="generation-form" class="form-grid">
+        <label>Event<select id="kind"><option value="motion">General debate</option><option value="round_set">Parliamentary</option><option value="ld_framework">Lincoln–Douglas</option><option value="pf_brief">Public Forum</option><option value="bill">Congress</option><option value="resolution">Policy</option></select></label>
+        <label>Prep minutes<input id="count" type="number" min="1" max="60" value="15"></label>
+        <label class="wide">Motion and infoslide<textarea id="theme" rows="4" maxlength="12000" required placeholder="Choose a motion from the library, or paste one here."></textarea></label>
+        <button class="button" type="submit">Open prep worksheet</button>
+      </form>
+      <div id="prep-workspace" hidden>
+        <p id="prep-prompt" class="section-intro"></p>
+        <label for="prep-notes"><strong>Your prep notes</strong></label>
+        <textarea id="prep-notes" rows="18" maxlength="30000" style="display:block;width:100%;margin:12px 0;padding:16px;font:inherit;background:var(--card);border:1px solid var(--line)"></textarea>
+        <div class="actions"><button id="prep-save" class="button">Save notes</button><button id="prep-export" class="button secondary">Download notes</button></div>
+      </div>
+      <p id="generation-output" role="status">Local worksheet. No AI.</p>
+    </section>
+    <section id="history" class="panel route-resources" aria-labelledby="history-heading">
+      <div class="section-head"><div><h2 id="history-heading">Saved Prep</h2></div><button id="refresh-history" class="button secondary" type="button">Refresh</button></div>
+      <div id="history-list" class="cards"></div>
+    </section>
+    <section id="evidence" class="panel route-resources" aria-labelledby="evidence-heading">
+      <div class="section-head"><div><h2 id="evidence-heading">Evidence Guide</h2></div></div>
+      <p>Check the author, date, context, and original publication. Confirm that the evidence supports your claim.</p>
+        <p><a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="https://www.congress.gov/" target="_blank" rel="noopener noreferrer">Congress.gov</a> · <a href="https://opencaselist.com/" target="_blank" rel="noopener noreferrer">OpenCaseList</a> · <a href="https://www.kut.cards/archive" target="_blank" rel="noopener noreferrer">Kut.cards public archive</a></p>
+    </section>
+    <section id="caselist" class="panel feature evidence-lab" aria-labelledby="caselist-heading">
+      <div class="section-head"><div><h2 id="caselist-heading">Evidence Search</h2></div><span class="pill pill-muted">Public archive</span></div>
+      <p class="section-intro">Search by argument and function, then verify the original article.</p>
+      <form id="caselist-form" class="evidence-search-form">
+        <label class="evidence-query">Argument, author, tag, or exact phrase<input id="caselist-query" type="search" maxlength="160" autocomplete="off" placeholder='Try: "carbon leakage" steel border adjustment'></label>
+        <label>Year<select id="caselist-year"><option value="">All years</option></select></label>
+        <label>Collection / camp<input id="caselist-organization" maxlength="60" autocomplete="off" placeholder="Open Evidence, Michigan, GDI…"></label>
+        <label>Argument type<select id="caselist-category"><option value="">All types</option><option>Affirmative</option><option>Blocks</option><option>Counterplan</option><option>Disadvantage</option><option>Evidence</option><option>Kritik</option><option>Negative</option><option>Topicality</option></select></label>
+        <div class="evidence-search-actions"><button class="button" type="submit">Search connected caselist</button><a id="evidence-open-kut" class="button secondary" href="https://www.kut.cards/archive" target="_blank" rel="noopener noreferrer">Search public card archive</a></div>
+      </form>
+      <div id="evidence-query-plan" class="evidence-query-plan" aria-live="polite"><strong>Search tip</strong><p>Add the argument and its job: link, solvency, impact, answer, or comparison.</p></div>
+      <div id="caselist-results" class="cards"><p class="muted">Search the public archive or connected OpenCaseList.</p></div>
+    </section>
+    <section id="theory" class="panel theory-course" aria-labelledby="theory-heading">
+      <header class="theory-hero">
+        <div>
+          <p class="eyebrow">Theory</p>
+          <h2 id="theory-heading">The Goal of Theory</h2>
+          <p class="theory-deck">Prove that a practice caused abuse and tell the judge how to resolve it.</p>
+        </div>
+        <aside class="theory-format-note" aria-label="Format warning">
+          <strong>Check the format and judge.</strong>
+          <p>Theory norms differ across LD, policy, parli, PF, and BP.</p>
+        </aside>
+      </header>
+
+      <div class="theory-chapter">
+        <div class="theory-chapter-label"><span>01</span><p>Big picture</p></div>
+        <div class="theory-chapter-body">
+          <h3>What theory does</h3>
+          <p>Theory sets a rule for the round. A complete argument states the rule, proves a violation, explains the abuse, and gives the judge a remedy.</p>
+          <div class="theory-callout">
+            <p><strong>Weak:</strong> “They read a PIC. That destroys fairness and education.”</p>
+            <p><strong>Better:</strong> “Their PIC uses an unpredictable exception chosen after hearing our case. We could not prepare offense against every possible carve-out. Reject the counterplan.”</p>
+          </div>
+          <h4>When to run theory</h4>
+          <ol class="theory-checklist">
+            <li><strong>Demonstrated abuse:</strong> identify what they did and the ground, preparation, access, or speech time you lost.</li>
+            <li><strong>Judge adaptation:</strong> check the judge’s preferences and decide whether the shell is worth the time.</li>
+          </ol>
+          <p class="theory-rule-of-thumb">If you cannot explain the abuse, answer the argument instead.</p>
+        </div>
+      </div>
+
+      <div class="theory-chapter">
+        <div class="theory-chapter-label"><span>02</span><p>Run the shell</p></div>
+        <div class="theory-chapter-body">
+          <h3>Build the shell</h3>
+          <div class="theory-components">
+            <article><p class="eyebrow">1 · Interpretation</p><h4>State the rule.</h4><p>Write one clear rule that both sides could follow.</p><p class="theory-example">“The negative may defend no more than one conditional advocacy.”</p></article>
+            <article><p class="eyebrow">2 · Violation</p><h4>Show what they did.</h4><p>Quote the argument, answer, or conduct that broke the rule.</p><p class="theory-example">“The 1NC made two counterplans and the kritik conditional.”</p></article>
+            <article><p class="eyebrow">3 · Standards</p><h4>Explain the abuse.</h4><p>Show how the violation harmed ground, predictability, reciprocity, clash, education, or access.</p></article>
+            <article><p class="eyebrow">4 · Impacts / voters</p><h4>Explain why it matters.</h4><p>Connect the abuse to fairness, education, or accessibility.</p></article>
+            <article><p class="eyebrow">5 · Paradigmatic issues</p><h4>Tell the judge what to do.</h4><p>Cover sequencing, interpretation comparison, remedy, RVIs, and scope. A priori is the sequencing issue.</p></article>
+          </div>
+          <h4>Recommended standards</h4>
+          <p>Use one or two. Explain the link instead of listing labels.</p>
+          <div class="theory-standard-menu" aria-label="Recommended theory standards">
+            <article><p class="eyebrow">Default</p><h4>Predictable limits</h4><p>Use when their model creates too many possible cases, advocacies, or exceptions. Name what you could not prepare for.</p></article>
+            <article><p class="eyebrow">Default</p><h4>Reciprocal ground</h4><p>Use when one side gets more offense, more options, or less commitment. Name the ground or time you lost.</p></article>
+            <article><p class="eyebrow">Situational</p><h4>Clash / education</h4><p>Use when their model avoids the central topic or prevents direct comparison.</p></article>
+            <article><p class="eyebrow">Situational</p><h4>Accessibility</h4><p>Use when the practice creates a specific barrier to participation or comprehension.</p></article>
+          </div>
+          <div class="theory-shell-card">
+            <p class="eyebrow">A speech-ready shell</p>
+            <p><strong>Interpretation:</strong> The negative may defend no more than one conditional advocacy.</p>
+            <p><strong>Violation:</strong> They marked two counterplans and the kritik conditional in the 1NC.</p>
+            <p><strong>Standard:</strong> Three disposable worlds force contradictory 2AC answers while the negative can abandon any of them. One conditional advocacy preserves testing without the same time skew.</p>
+            <p><strong>Impact:</strong> The affirmative loses reciprocal ground and speech time.</p>
+            <p><strong>Paradigmatic issues:</strong> Evaluate theory a priori. Prefer competing interpretations. Drop the debater only if dropping the extra advocacies cannot repair the skew. No RVI.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="theory-chapter">
+        <div class="theory-chapter-label"><span>03</span><p>Answer the shell</p></div>
+        <div class="theory-chapter-body">
+          <h3>Answer in order</h3>
+          <div class="theory-answer-order">
+            <article><span>A</span><div><h4>We meet</h4><p>Show that your practice follows their interpretation.</p></div></article>
+            <article><span>B</span><div><h4>Counter-interpretation</h4><p>Give a different rule that you meet.</p></div></article>
+            <article><span>C</span><div><h4>Counter-standards</h4><p>Explain why your rule is fairer, more educational, or more accessible.</p></div></article>
+            <article><span>D</span><div><h4>Paradigmatic issues</h4><p>Answer a priori, competing interpretations, the remedy, and the claimed scope.</p></div></article>
+            <article><span>E</span><div><h4>RVI</h4><p>Use an RVI only with offense such as time skew or deterrence of frivolous theory.</p></div></article>
+          </div>
+        </div>
+      </div>
+
+      <div class="theory-chapter">
+        <div class="theory-chapter-label"><span>04</span><p>Paradigmatic issues</p></div>
+        <div class="theory-chapter-body">
+          <h3>How the judge evaluates theory</h3>
+          <div class="theory-table-wrap">
+            <table class="theory-table">
+              <thead><tr><th>Question</th><th>One model</th><th>The other model</th><th>What actually decides it</th></tr></thead>
+              <tbody>
+                <tr><th>When?</th><td><strong>A priori:</strong> evaluate theory before substance.</td><td><strong>With substance:</strong> use later clash and repair.</td><td>Did the violation prevent fair evaluation of substance?</td></tr>
+                <tr><th>What remedy?</th><td><strong>Drop the debater:</strong> vote against the violator.</td><td><strong>Drop the argument:</strong> reject only the abusive position.</td><td>Can the narrower remedy repair the harm?</td></tr>
+                <tr><th>How compare rules?</th><td><strong>Competing interpretations:</strong> choose the better rule.</td><td><strong>Reasonability:</strong> accept any rule above a clear threshold.</td><td>Does the judge need the best rule or an adequate one?</td></tr>
+                <tr><th>Can defense win?</th><td><strong>RVI:</strong> the respondent can win the ballot on theory.</td><td><strong>No RVI:</strong> defeating the shell returns to substance.</td><td>Deterring frivolous shells versus protecting legitimate objections.</td></tr>
+                <tr><th>Which scope?</th><td><strong>Norm setting:</strong> evaluate the practice across rounds.</td><td><strong>In-round abuse:</strong> evaluate harm in this round.</td><td>Are possible future harms enough?</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="theory-rule-of-thumb">Winning one issue does not decide the others. A priori, remedy, interpretation comparison, and RVIs require separate warrants.</p>
+        </div>
+      </div>
+
+      <div class="theory-chapter theory-case-study">
+        <div class="theory-chapter-label"><span>05</span><p>See it in a round</p></div>
+        <div class="theory-chapter-body">
+          <h3>Round example</h3>
+          <p>Watch the theory shell in the 2026 NPDL TOC semifinal at <a href="https://www.youtube.com/watch?v=pp1w0WATt00&t=586s" target="_blank" rel="noopener noreferrer">9:46–13:54</a> and the response at <a href="https://www.youtube.com/watch?v=pp1w0WATt00&t=1141s" target="_blank" rel="noopener noreferrer">19:01–23:00</a>.</p>
+          <ol class="theory-watch-list">
+            <li>Flow the interpretation and violation before any impacts.</li>
+            <li>Label each standard, voter, and paradigmatic issue.</li>
+            <li>Identify the strongest response.</li>
+          </ol>
+          <div class="actions"><a class="button" href="#drills">Practice theory now</a></div>
+        </div>
+      </div>
+
+      <aside class="theory-sources">
+        <h3>Theory Sources</h3>
+        <ul>
+          <li><a href="https://www.parliamentarydebate.org/news/2026/4/7/theory-guide" target="_blank" rel="noopener noreferrer">NPDL Theory Guide</a> — shell structure, common standards, underviews, and responses.</li>
+          <li><a href="https://circuitdebater.org/w/index.php/Structure_of_a_Shell" target="_blank" rel="noopener noreferrer">Circuit Debater: Structure of a Shell</a> — competing interpretations, reasonability, remedies, RVIs, and norm-setting.</li>
+          <li><a href="https://www.equalityinforensics.org/resources/lincoln-douglas-resources/introduction-to-theory" target="_blank" rel="noopener noreferrer">Equality in Forensics: Introduction to Theory</a> — accessible LD-oriented examples and counter-interpretations.</li>
+          <li><a href="https://www.worlddebating.org/wudc-manual" target="_blank" rel="noopener noreferrer">Current WUDC Manual</a> — BP rules and adjudication context, including POIs.</li>
+          <li><a href="https://debateus.org/policy-debate-terminology/" target="_blank" rel="noopener noreferrer">DebateUS Policy Terminology</a> — counterplan and PIC vocabulary.</li>
+        </ul>
+        <p>Theory norms vary by event, tournament, and judge. These sources teach recurring models; they do not create universal rules.</p>
+      </aside>
+    </section>
+    <section id="drills" class="panel practice-studio" aria-labelledby="practice-heading">
+      <div class="practice-hero">
+        <div>
+          <h2 id="practice-heading">Practice Studio</h2>
+            <p class="section-intro">Choose a scenario, answer under time pressure, and review your response.</p>
+        </div>
+        <div class="practice-trust" aria-label="Practice storage and cost details">
+          <span class="practice-badge">Free · no account</span>
+          <p>Word counts and rubrics are self-review tools.</p>
+        </div>
+      </div>
+
+      <form id="practice-filters" class="practice-filters" role="search">
+        <div class="practice-search">
+          <label for="practice-query">Search drills</label>
+          <input id="practice-query" type="search" maxlength="80" autocomplete="off" placeholder="Try theory, articulation, link, or collapse">
+        </div>
+        <label>Category<select id="practice-category"><option value="">All categories</option></select></label>
+        <label>Format<select id="practice-format"><option value="">All formats</option></select></label>
+        <label>Level<select id="practice-difficulty"><option value="">Any level</option></select></label>
+        <button id="practice-clear-filters" class="button quiet" type="button">Clear</button>
+      </form>
+
+      <div class="practice-command-deck">
+        <section class="practice-circuit" aria-labelledby="practice-circuit-heading">
+          <div class="practice-card-heading"><div><h3 id="practice-circuit-heading">Daily Circuit</h3></div><span id="practice-circuit-date" class="practice-micro-label"></span></div>
+          <p class="practice-circuit-copy">Three drills, refreshed daily.</p>
+          <div id="practice-circuit-list" class="practice-circuit-list"></div>
+          <button id="practice-start-circuit" class="button" type="button">Start today’s circuit</button>
+        </section>
+        <aside class="practice-progress-card" aria-labelledby="practice-progress-heading">
+          <div class="practice-card-heading"><div><h3 id="practice-progress-heading">Practice Record</h3></div><span id="practice-saved-count" class="practice-micro-label">0 reps</span></div>
+          <div class="practice-metrics"><div><strong id="practice-metric-completed">0</strong><span>completed</span></div><div><strong id="practice-metric-streak">0</strong><span>day streak</span></div><div><strong id="practice-metric-average">—</strong><span>avg words</span></div></div>
+          <p class="practice-local-note" id="practice-storage-note">Saved locally. Export for backup.</p>
+          <div class="practice-record-actions"><button id="practice-export" class="button secondary" type="button">Export record</button><button id="practice-clear-data" class="button quiet" type="button">Clear record</button></div>
+        </aside>
+      </div>
+
+      <div class="practice-workspace">
+        <section class="practice-library" aria-labelledby="practice-library-heading">
+          <div class="practice-library-head"><div><h3 id="practice-library-heading">Drill Library</h3></div><span id="practice-result-count" class="practice-micro-label" aria-live="polite">Loading drills…</span></div>
+          <div id="practice-drill-list" class="practice-drill-list" aria-live="polite" aria-busy="true"></div>
+          <p id="practice-data-error" class="practice-data-error" role="alert" hidden></p>
+        </section>
+
+        <section id="practice-session" class="practice-session" aria-labelledby="practice-session-heading" hidden>
+          <div class="practice-session-head"><div><p class="eyebrow">Live rep</p><h3 id="practice-session-heading">Open a drill</h3><p id="practice-session-meta" class="practice-session-meta"></p></div><button id="practice-close-session" class="button quiet" type="button">Close</button></div>
+          <div class="practice-scenario-bar"><div><span class="practice-micro-label">Scenario</span><strong id="practice-scenario-label"></strong></div><button id="practice-new-scenario" class="button secondary" type="button">New scenario</button></div>
+          <div class="practice-scenario"><p id="practice-scenario-setup"></p><blockquote id="practice-opponent-claim"></blockquote><div class="practice-scenario-task"><span class="practice-micro-label">Round job</span><p id="practice-scenario-task"></p></div><p id="practice-source" class="practice-source" hidden></p></div>
+          <div class="practice-stage-progress"><span id="practice-stage-label">Stage 1</span><div class="practice-stage-track"><span id="practice-stage-fill"></span></div><span id="practice-stage-count">1 / 1</span></div>
+          <div class="practice-timer-row"><div><span class="practice-micro-label">Mechanical timer</span><strong id="practice-timer" role="timer">01:30</strong></div><div class="practice-timer-actions"><button id="practice-timer-toggle" class="button secondary" type="button">Start timer</button><button id="practice-timer-reset" class="button quiet" type="button">Reset</button></div></div>
+          <section id="practice-recorder" class="practice-recorder" aria-labelledby="practice-recorder-heading">
+            <div><span class="practice-micro-label">Local audio</span><strong id="practice-recorder-heading">Record Your Answer</strong><p id="practice-recorder-status">Audio stays in this tab and is never uploaded.</p></div>
+            <div class="practice-recorder-actions"><button id="practice-record-toggle" class="button secondary" type="button">Record rep</button><button id="practice-record-clear" class="button quiet" type="button" hidden>Discard</button></div>
+            <audio id="practice-recording-playback" controls hidden></audio>
+          </section>
+          <div class="practice-prompt-card"><span class="practice-micro-label">Your task</span><p id="practice-stage-prompt"></p><ul id="practice-stage-constraints" class="practice-constraints"></ul></div>
+          <form id="practice-stage-form" class="practice-response-form">
+            <label for="practice-response">Your response <span id="practice-word-limit-label" class="practice-label-note"></span></label>
+            <textarea id="practice-response" rows="7" maxlength="5000" placeholder="Write the move you would give in the round…"></textarea>
+            <div class="practice-word-meter"><span id="practice-word-count">0 words</span><span id="practice-word-target"></span><div class="practice-meter-track"><span id="practice-word-meter-fill"></span></div><span class="practice-count-note">Mechanical count; punctuation is ignored.</span></div>
+            <div class="practice-response-actions"><button id="practice-submit-stage" class="button" type="submit">Submit attempt</button><button id="practice-next-stage" class="button secondary" type="button" hidden>Next stage</button></div>
+          </form>
+          <section id="practice-feedback" class="practice-feedback" aria-labelledby="practice-feedback-heading" hidden><div class="practice-feedback-heading"><div><p class="eyebrow">Review</p><h4 id="practice-feedback-heading">Self-Review</h4></div><span id="practice-attempt-stats" class="practice-micro-label"></span></div><p id="practice-coach-note" class="practice-coach-note"></p><div class="practice-rubric"><p class="practice-micro-label">Your assessment</p><div id="practice-rubric-list"></div></div><label class="practice-notes-label" for="practice-self-notes">Notes <span>optional</span></label><textarea id="practice-self-notes" rows="3" maxlength="600" placeholder="What would you change next time?"></textarea><button id="practice-save-review" class="button secondary" type="button">Save review</button></section>
+        </section>
+      </div>
+
+      <section class="practice-history" aria-labelledby="practice-history-heading"><div class="practice-library-head"><div><h3 id="practice-history-heading">Recent Attempts</h3></div><span class="practice-label-note">Saved locally · up to 100</span></div><div id="practice-history-list" class="practice-history-list"><p class="muted">Completed stages appear here.</p></div></section>
+    </section>
+    <section id="tabroom" class="panel tabroom-panel">
+      <div class="section-head">
+        <div><h2>My Rounds</h2></div>
+        <span id="tabroom-status" class="pill pill-muted">Checking…</span>
+      </div>
+      <p id="tabroom-message" class="muted" role="status" aria-live="polite">Checking your Tabroom link…</p>
+      <div class="tabroom-actions">
+        <button id="tabroom-link-start" class="button" type="button">Start secure extension link</button>
+        <button id="tabroom-sync" class="button secondary" type="button" disabled>Sync now</button>
+        <button id="tabroom-unlink" class="button quiet" type="button" disabled>Unlink</button>
+      </div>
+      <div id="tabroom-link-help" class="tabroom-help" hidden>
+        <h3>Finish in the browser extension</h3>
+        <ol>
+          <li>Keep this page open and open the KDS Tabroom Linker extension.</li>
+          <li>Sign in to <a href="https://www.tabroom.com" target="_blank" rel="noopener">tabroom.com</a> in the same browser.</li>
+          <li>Choose <strong>Link to KDS</strong>. The extension sends only the existing session cookie through the one-time pairing endpoint.</li>
+        </ol>
+        <details class="extension-setup">
+          <summary>Loading the extension for local testing</summary>
+          <ol>
+            <li>Open <code>chrome://extensions</code>, enable <strong>Developer mode</strong>, then choose <strong>Load unpacked</strong> and select the repository’s <code>extension/</code> folder.</li>
+            <li>Copy the generated extension ID shown on that card. The exact origin is <code>chrome-extension://&lt;that-id&gt;</code>.</li>
+            <li>Set <code>KDS_EXTENSION_ORIGINS</code> to that exact origin in the Worker environment, then reload the extension. Do not use a wildcard or a made-up ID.</li>
+          </ol>
+        </details>
+        <p class="muted">A short-lived challenge was issued for this account:</p>
+        <div class="challenge-row"><code id="tabroom-challenge">—</code><button id="copy-tabroom-challenge" class="button secondary" type="button">Copy</button></div>
+        <p class="muted small">Never paste your Tabroom password or token into this page. The extension completes <code>POST /tabroom/extension-link</code>.</p>
+      </div>
+      <div class="tabroom-progress" hidden>
+        <label for="tabroom-progress">Sync progress</label>
+        <progress id="tabroom-progress" max="100" value="0"></progress>
+        <span id="tabroom-progress-label" class="muted">Queued</span>
+      </div>
+      <div class="tabroom-rounds-head"><h3>Recent rounds</h3><span id="tabroom-summary" class="muted">No synced rounds yet.</span></div>
+      <div id="tabroom-rounds-list" class="cards"><p class="muted">Link Tabroom and sync your record to see rounds here.</p></div>
+    </section>
+<aside style="margin-top:24px"><h3>Sources</h3><p>Drills use original exercises, timestamped <a href="https://www.parliamentarydebate.org/">NPDL rounds</a>, the <a href="https://www.kut.cards/archive">Kut.cards archive</a>, and published technique guides. Verify evidence in the original source.</p></aside>  </main>
+  <footer><span>Kantian Debate Society</span><span>© 2026 · Open scholarship for serious practice.</span></footer>
+  <script type="module" src="/app.js"></script><script type="module" src="/generation-ui.js"></script><script type="module" src="/rounds-ui.js"></script>
+  <script type="module" src="/features.js"></script>
+  <script type="module" src="/practice.js"></script>
+</body>
+</html>
+
+
+
+
+

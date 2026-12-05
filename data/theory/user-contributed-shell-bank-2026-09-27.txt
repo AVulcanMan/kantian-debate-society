@@ -1,0 +1,279 @@
+
+1. Content Warnings Theory Shell
+Interpretation:
+The negative must read content warnings before reading arguments that contain potentially triggering content in this round.
+Violation:
+The negative team read content involving *trigger warning* [insert specific content] without providing a content warning beforehand.
+Standards:
+Psychic violence: Content warnings are essential because they allow individuals to prepare mentally before engaging with potentially triggering content. Without content warnings, the round becomes antagonistic and harmful, especially towards underprivileged communities, which can result in psychic violence. Despite this, college dropout statistics still remain a concern in the United States education sector. What percentage of people drop out of college? Around 23.3% of undergraduate students leave universities and colleges every year (Education Data Initiative [EDI], 2021)
+Predator logic: When teams fail to provide content warnings, they are exploiting marginalized communities’ trauma, which forces them out of the debate space and actively harms their ability to participate.
+Access: Failing to provide content warnings makes debate inaccessible to marginalized groups, perpetuating a space dominated by privileged individuals. This reduces the diversity of perspectives and turns debate into a forum that reinforces problematic assumptions.
+Voter:
+Fairness: Psychic violence impacts competitors' ability to engage with the round, skewing fairness entirely in favor of the negative team. Fairness is an a priori issue because without it, the competitive integrity of the debate is destroyed.
+Education: Allowing teams to avoid content warnings limits the educational value of debate. Marginalized voices are silenced, which eliminates diverse and meaningful discussions from the round.
+Paradigmatic Issue:
+Drop the debater: Failing to provide content warnings creates an unsafe and hostile debate environment, violating basic principles of accessibility. This round should be decided on the grounds of psychic violence and access, which impacts the whole debate community. Dropping the debater discourages future violations and this can only be done through voting [insert side].
+A Priori
+RVI’s Bad
+
+2. No Neg Fiat Theory Shell
+Interpretation:
+The negative team must not read a counterplan, and should only engage with the affirmative plan and corresponding case in this round.
+Violation:
+The negative team presented a counterplan in the LOC.
+Standards:
+Limits: The negative gets 20 minutes to prepare against the affirmative case, whereas the affirmative has no way to predict or prepare for an unlimited number of counterplans. This creates an unfair advantage for the negative.
+Topic clash: Counterplans allow the negative to moot affirmative advantages, destroying the unique clash about the topic. Clash is critical for meaningful debate because it’s where unique education emerges.
+Voter:
+Fairness: The use of counterplans skews the ground and places an undue burden on the affirmative. This creates an unbalanced debate where the negative can moot affirmative arguments without having to engage them.
+Education: Topic-specific clash is essential for producing educational debates. Allowing counterplans undermines this clash by shifting the focus away from the topic and toward counterfactual worlds.
+Paradigmatic Issue:
+Drop the debater: The neg should lose because they provided a counterplan and dropping the debater and voting Aff will help set a precedent against this unfair practice that violates the key principles of fairness and education.
+A Priori: You must decide the rules of a game before actually playing the game, and so applying the same analogy to debate, the rules of debate must be settled before we even engage in a debate. As such, the theory shell is layered above case and so whoever wins on theory wins the round as a whole.
+Competing Interpretations:
+The best interpretation should win based on which model better promotes fairness and education.
+
+3. Condo Bad Theory Shell
+Interpretation:
+The negative must not read a conditional advocacy (i.e., they cannot present multiple, contradictory worlds and then choose one) in this round.
+Violation:
+The negative team presented a conditional counterplan and is attempting to defend multiple contradictory worlds.
+Standards:
+Strat skew: Conditionality allows the negative to defend multiple worlds, giving them an unfair number of collapse strategies. They can kick out of offense and focus solely on one argument, which moots most of the affirmative’s case.
+Depth of education: Conditionality forces the affirmative to spread thinly across multiple strategies in the 2AC, preventing deep engagement with any one strategy. Depth is more educational than breadth, particularly in parliamentary debate, where each round presents new topics.
+Voter:
+Fairness: Conditionality allows the negative to manipulate the flow by kicking out of offense at any point, leaving the affirmative at an unfair disadvantage.
+Education: Allowing conditionality reduces the quality of education by diluting the depth of engagement in the round, which is vital for nuanced understanding of the resolution.
+Paradigmatic Issue:
+Drop the debater: Conditionality creates an overwhelming strategic advantage that destroys the integrity of the round. The [insert side] should be dropped from the ballot for this violation to prevent further abuse in future rounds.
+
+4. PICs Bad Theory Shell
+Interpretation:
+The negative must not read a Plan-Inclusive Counterplan (PIC) that picks out a part of the affirmative plan and uses it in this round.
+Violation:
+The negative team read a PIC by excluding a specific part of the affirmative plan and presenting an alternative advocacy in [insert example and speech here].
+Standards:
+Strat skew: PICs allow the negative to steal most of the affirmative’s ground and find a single aspect of the plan to exclude, leaving the affirmative with little offense. It’s impossible for the affirmative to anticipate or make solvency deficits against an infinite number of PICs in only 20 minutes of prep.
+Breadth of education: PICs force the debate to narrow down to very specific issues, reducing the breadth of education. Breadth is more valuable in parliamentary debate because it provides a holistic understanding of the topic, unlike other formats which already emphasize depth.
+Voter:
+Fairness: PICs create an overwhelming strategic advantage for the negative by skewing the ground and leaving the affirmative without meaningful offense.
+Education: The loss of breadth prevents debaters from engaging with broader topics, which is particularly important in parli debate where each round focuses on different resolutions.
+Paradigmatic Issue:
+Drop the debater: PICs undermine the fairness and educational integrity of the debate and hence dropping the debater incentives the [insert side] to stop relying on such a topic. Prevent the further abuse of this tactic and vote [insert side].
+A Priori: You must decide the rules of a game before actually playing the game, and so applying the same analogy to debate, the rules of debate must be settled before we even engage in a debate. As such, the theory shell is layered above case and so whoever wins on theory wins the round as a whole.
+Competing Interpretations:
+The best interpretation should win based on which model better promotes fairness and education.
+
+5. Multi-Actor Fiat Bad Theory Shell
+Interpretation:
+The negative must not fiat multiple actors within a single advocacy from this round.
+Violation:
+The negative team presented a counterplan or strategy that relies on multiple actors taking action to solve the case.
+Standards:
+Ground: Allowing multiple actors in the debate lets the negative fiat out of all possible offense by manipulating actor combinations. This makes it impossible for the affirmative to present meaningful offense or clash with the negative.
+Real-world education: Fiating multiple actors promotes unrealistic solutions, which undermines the value of debate as a model for real-world policymaking. Policymakers must contend with conflicts and opposition, and debate should reflect those constraints.
+Voter:
+Fairness: Multi-actor fiat destroys fairness by allowing the negative to have too much strategic flexibility. The affirmative cannot prepare or engage meaningfully with an ever-shifting counterfactual world.
+Education: Multi-actor fiat distorts real-world modeling, which reduces the educational value of the round.
+Paradigmatic Issue:
+Drop the debater: Multi-actor fiat should lead to the judge dropping the debater because it fundamentally undermines fairness.
+
+6. Universal Specification (U-SPEC)/Defend Whole Res
+Interpretation:
+The affirmative must defend the resolution’s universal implementation in all cases within a fiatted plantext in this round.
+Violation:
+The affirmative only defends a specific subset of the resolution, avoiding the broader resolutional mandate. For example, in a resolution about geoengineering, the aff only advocates for ocean iron fertilization, instead of defending all forms of geoengineering.
+Standards:
+Predictable Ground:
+The affirmative specific approach delinks major negative disads and narrows the scope of debate. Predictability is crucial for both negative strategy and education.
+Race to the Bottom:
+Allowing plan parameterization incentivizes smaller, unpredictable affirmatives, reducing long-term predictability in future debates.
+Predictability Key to Education and Solvency:
+Without predictable ground, the neg loses access to tailored disadvantages and solvency arguments, preventing accurate truth-testing of the aff’s solvency claims.
+Breadth of Education:
+A narrow plan limits discussion on broader resolutional implementation, stunting the educational scope of the debate.
+Localism vs. Global Solvency:
+The aff’s hyper-localized approach fails to address structural issues on a global scale, exemplified by movements like BLM which struggle to solve deeper systemic issues due to their localized focus.
+Real World Applications:
+Broader policy discussion enhances educational value, ensuring debaters develop skills relevant to real-world policymaking.
+
+Voters:
+Education:
+U-SPEC broadens policy discussion, fostering a more comprehensive and effective educational experience.
+Fairness:
+Aff narrowing creates a prep skew and undermines fair competition by limiting neg ground.
+
+Paradigmatic Issues
+Role of the Ballot (ROB):
+The judge should evaluate the round based on who best defends an educational and predictable model of debate. Defending the resolution’s universal implementation ensures more clash and real-world application.
+Truth-testing:
+The judge should assume truth-testing of the aff’s solvency hinges on predictable ground and the neg’s ability to test the aff’s claims across multiple policies, rather than a limited subset. If the negative can’t prepare proper solvency arguments, accurate evaluation is impossible.
+No Reverse Voting Issues (RVIs):
+If the affirmative attempts to turn the theory debate, it should not generate offense for them, as the point of this shell is to check abuse, not allow them to recover from it.
+A priori:
+You must decide the rules of a game before actually playing the game, and so applying the same analogy to debate, the rules of debate must be settled before we even engage in a debate. As such, the theory shell is layered above case and so whoever wins on theory wins the round as a whole.
+Competing Interpretations:
+The best interpretation should win based on which model better promotes fairness and education.
+
+
+7. Sunset Theory
+Interpretation:
+The 1AC (PMC) must specify an end date for their plan if it’s enacted through the U.S. Congress, in this round.
+Violation:
+The [insert side] either refuse to specify an end date or claim their plan lasts indefinitely.
+Standards:
+Clash: Not specifying an end date makes it impossible to weigh long-term impacts, preventing fair clash on all of the [insert side]’s points.
+Moving Target: The [insert side] can shift the timeframe during MG/MO to delink our ground, skewing us out of responses.
+Potential Abuse: Failure to specify encourages the [insert side] to abuse ground in future rounds, skewing our prep.
+Real World: All U.S. bills have end dates; this lack of specification departs from real-world political methodology, reducing educational value.
+Voters:
+Fairness
+Education
+Paradigmatic Issues:
+A priori
+Drop the Debater
+Competing Interpretations
+RVIs bad 
+
+8. Spreading Theory
+
+Interpretation: The speaker must must speak at a rate that is accessible for all competitors and judges
+
+
+Violation: A. We called speed and they didn’t slow down B. We made a request before the round to not spread C. Lack of a bright line is not a reason to ignore the shell (more on this in the reasonability debate)
+
+Standards: 
+Clash: There’s no possible way for us to clash with them if we can’t even understand what they’re saying. If we don’t have any way to even understand what’s being said, how do we even debate; they might as well have been speaking in a foreign language.
+Depth of Education: Talking at an inaccessible rate limits discussion on the actual resolution meaning we can’t learn anything from this round. Considering the fact that our opponents also ran [insert number] arguments on us, there’s no way for us to speak at a reasonable pace and actually have an in-depth discussion of all of the points raised by the opponents.
+Competitive Equity: Opponents get an unfair advantage by talking at a ludicrous speed, enabling them to say way more arguments that we can’t even understand due to the speed they’re going at. 
+Fairness - If our opponents are effectively undermining our ability to engage with their arguments or limiting our time to present our case, then we are at a significant disadvantage. Without a fair environment for debate, constructive clash is compromised. If this becomes the norm, more participants may resort to spreading, further diminishing the fairness in a debate. This leads to the Collapse of the Debate Space because no one wants to debate under such inequitable conditions. 
+Education - In terms of the standard of depth in education, the spreading utilized by the [insert side] during their [insert speech] impairs our ability to engage with the topic meaningfully. This approach limits the opposing side's capacity to fully grasp the arguments being made, leading to claims that may seem well-articulated to the presenting team, yet lack robust reasoning and depth for those on the opposing side. Consequently, this means that the opposing side’s understanding of the topic is not as thorough as it could be if the [insert side] had chosen not to spread.
+Accessibility - Debate is an intellectual activity and spreading introduces physical barriers such as writing/typing speed + speaking speed, making debate inaccessible to  both the participants and spectators. Judge, consider the analogy of playing chess with 50-pound pieces. It’s just an illogical barrier that decreases participation + interest in the activity. 
+
+      Paradigmatic Issues
+Role of the Ballot (ROB):
+The judge should evaluate the round based on who best defends a fair, educational, and accessible debate round. Talking at a rate that almost everybody can understand is much better than speaking at a speed that is clearly trying to spread us out of the round. 
+Truth-testing:
+Evaluate through reasonability (not competing interps)
+Questions of exclusion have no bright line.
+Competing interpretations in a theory position about exclusion is nonsensical. While there is no bright line for what is spreading, you know it when you see it.
+Risk of exclusion always outweighs any strategic advantage spreading provides
+Judge Intervention Good: Judge is the only check back against inequity and the only one who can fairly determine if one side was skewed out of the round b/c of spreading. 
+Reverse Voting Issues (RVIs) Bad:
+If the affirmative attempts to turn the theory shell, it should not generate offense for them, as the point of this shell is to check abuse, not allow them to benefit from it. If a team happens to be good at theory debate, they can just keep getting off with abuses scot free through RVIs, so don’t permit it.
+A Priori: You must decide the rules of a game before actually playing the game, and so applying the same analogy to debate, the rules of debate must be settled before we even engage in a debate. As such, the theory shell is layered above case and so whoever wins on theory wins the round as a whole.
+Drop the Debater: Spreading undermines debate by overwhelming opponents with unmanageable arguments, preventing proper engagement. Vote against [insert side] to discourage this tactic. Pre-Fiat arguments impact the debate space directly, so prioritize tangible impacts over hypothetical scenarios.
+
+9. Prefiat Involvement
+Interpretation: Debaters must defend a method for debaters, judges, and spectators to assist in the pre-fiat implementation of the resolution in this round.
+Clarify: Activist strategy for people to follow
+Violation: PMC provides a plan that only accounts for {large body e.g. USFG/NATO}, not something that anyone in the room can actually implement. Disconnected from {body} and people in the room to get policy connected.
+Pre-empt: Even if policy edu helps w/ activism, it isn’t a concrete strategy for activism
+Standards: 
+Presumption: Voting aff doesn’t accomplish anything
+Engaged in Policy: Policy education is affordable. According to Princeton, the bottom 90% of people in the United States have no influence over policy making, our interp solves because learning how to engage with the state is portable between topics. 
+Micropolitics: Our motto of politics is better because it’s better for creating tangible change, better education, and solves interval politics and role playing good arguments. 
+Accessibility: {body} is made of thousands of agencies. You could teach people how to reach out to {body} or go to a protest or teach other people.
+Voter: Education -> This is the only reason that debate gets funded. It’s the only portable skill that we can take from this round.
+Education outweighs: Education controls the internal link for fairness b/c it frames what we view as fair.
+Paradigmatic Issues:
+A Priori: You must set the rules of the game before playing the game
+Drop the Debater to deter future abuse
+Competing Interps: Reasonability is hard to measure and requires significant judge intervention.
+No RVIs because our opponents are the ones being abusive
+
+
+10. POI Theory
+Interpretation:
+{Opponent side} must accept at least {number} POIs in their {speech} in this round.
+Violation:
+{Opponent side} didn’t accept {number} POIs in their speech
+Standards:
+Accessibility: We can’t understand their case and are unable to engage with it. It’s impossible for us to engage with their arguments when they debate in a way that’s clearly meant to skew us out of the round.
+(maybe) Ivory Tower: Our opponents spouted off a bunch of advanced vocabulary in an effort to make their case difficult to understand and refuse to accept POIs and explain it in simple terms so that they can win the round on us not being familiar with their lit.
+(For K’s) Our opponents seek to propagate a certain philosophy/ideology through the use of their K in this round. Realistically, if they don’t explain the complex terms they use, anyone that listens to them wouldn’t be able to understand the idea they’re defending and so their tactics in this round directly contradict their reasoning behind running the K.
+Depth of Education: There’s no way to get well rounded education from the round b/c our opponents refuse to answer any POIs so we get no actual education from this topic. 
+Clash: No way to engage with our opponents’ arguments if we can’t understand them and they refuse to explain them. Therefore this being a “debate” is simply superficial to the name as we can’t even begin to debate them without having points to clash on.
+Voters:
+Education: There’s no way to gain education from a round where one side can’t even understand the other. Reduced accessibility and no clash also lead to less education because we aren’t actually debating about each other’s arguments, diminishing the educational value of the round. No edu -> no point in debate -> schools don’t fund -> collapse.
+The whole point of debate is the education provided through clash. Without clash, debate loses all educational value.
+Fairness: Access is a key to debate because if people can’t access it there’s no incentive to debate. Not accepting POIs means we get no access to the debate space and can’t debate on equal ground. Not fair -> people discouraged and are less likely to join debate -> collapse of debate space
+Paradigmatic Issues:
+A Priori: We must establish the rules of a game before we play the game; cross apply the analogy to debate, so we must decide the rules of debate before we engage in it. Layer the shell above case.
+RVI’s Bad: If our opponents are just good at responding to theory, it allows them to just commit as many abuses as they please since they’ll always be able to just win off the theory shell that was supposed to call out THEIR wrongdoing. As such, even if we lose on the theory shell, don’t let our opponents gain ground on it and just drop it from the round.
+Drop the debater: Our opponents willingly chose to accept no POI’s in their [insert speech] and so give us your ballot to disincentivize them from doing this in the future. Like we lay out, all it does is prevent meaningful engagement with our opponent’s case through the use of an ivory tower. Vote [insert your side] to discourage such an abusive tactic in future rounds.
+  
+
+11. Fiatness
+The affirmative must specify and perform one form of physical exercise in the PMC.
+The negation must perform one form of physical exercise before the LOC.
+Physical exercise is any voluntary bodily movement that significantly increases heart rate, engages major muscle groups, and requires sustained effort beyond passive movement
+{Their side} did not perform one form of exercise before their {speech}. If they don’t take a POI -> In addition I asked a POI on whether or not they’d like to specify an exercise and they didn’t even take it. 
+Exercise is Key: Several studies found that aerobic exercise improves memory, information retention, and processing speed. Regular physical activity increases blood flow to the brain, boosting executive function. It also improves stamina for long tournaments and improves people’s lifespans. Debaters spend all day sitting in chairs and on computers which is terrible for physical fitness. 
+Better cognitive performance = better debate
+Better stamina = Higher quality late rounds
+Promote exercise to combat the unhealthy debate lifestyle
+Vicarious Motivation: Christakis & Fowler  study on social networks and obesity found that health behaviors, including exercise habits, spread through social networks b/c of social influence. If debaters start performing and reminding each other to exercise, then this vicarious motivation kicks in. 
+      d) Accessibility: If you have bad health and don’t exercise then you can’t enter the debate space, making this a pre-req to all other voters. Also you’re more likely to die and then you definitely can’t access the debate space. 
+          Fairness: It’s not fair if one side gets the benefits of exercise while the others don’t so we need to all equally advocate for exercise to ensure competitive equity. Furthermore, we should all be able to talk about our favorite exercise. We love jumping jacks and our opponents don’t even mention an exercise. 
+          Education: The benefits of exercise enable everyone to have a higher quality debate, leading to more education. Furthermore, exercise is educational and it’s important to know which exercises are the best to do. 
+     e)
+Apriori
+Drop the debater 
+RVIs bad b/c granting our opponents an RVI would agree w the messaging that exercise should be neglected and isn’t a focal part of our lives, propagating unhealthy lifestyles
+Competing interps >reasonability b/c reasonability involves judge intervention
+         
+
+
+
+A2 Perform if asked: This shows that our opponents continue neglecting exercise to prioritize debate, leading to worse health which will eventually impair all debaters’ abilities to participate in the debate space. EXERCISE AND FITNESS SHOULD BE THE NUMBER ONE PRIORITY NOT AN AFTERTHOUGHT.
+
+A2 Other things like hydration: 
+The Christakis & Fowler study on social networks shows that exercise habits spread socially. Enforcing exercise in-round creates long-term positive behavior changes beyond debate. Hydration doesn’t have this social contagion effect—it’s not something people need to be reminded of in the same way.
+Unlike hydration, which is a passive necessity, debate actively contributes to poor physical health because debaters sit for long periods, experience high stress, and often have sedentary lifestyles. Exercise is a direct counterbalance to the harms caused by debate, making it uniquely necessary to integrate.
+
+12. Reject 1NC/LOC Theory (Meta Theory)
+Strat: I think the strat here is to just say “Reject 1NC/LOC Theory since it skews the round against the Aff” at the end of the PMC and then run the full shell in MG (if the Neg runs a shell in LOC); kinda like a spike/trick. This functions best like that because then you can layer all the theory shells in MG and set up for Neg Block.
+
+Interpretation: The judge must reject Theory from the 1NC/LOC.
+Violation: Our opponents run Theory in the LOC/1NC speech.
+Standards:
+Strat Skew: If 1NC/LOC theory is allowed, then it’s an unfair strat advantage to the Neg. The MG already has to catch and refute all of the Neg offense, because if even one shell is dropped, Neg can simply collapse to it in Neg Block, proving no feasible way for the Aff to win the round in the resulting PMR.
+Reciprocity - Stats from NPDL show that in tech rounds, 60% of ballots go to Opp, inherently creating a skewed environment. Since the Neg, statistically, has an easier path to the ballot, you should reject 1NC/LOC Theory to give both sides an equal chance of winning ballots in tech rounds.
+Voters:
+Fairness - The standards show how the Neg has an inherent advantage in tech rounds, by the numbers, and why 1NC/LOC Theory has way too many advantages. As a result, the only way to provide a fair way for the Aff to compete in today’s tech round is to follow the Interp and vote for us to create a more debate space, especially in tech rounds like this.
+
+Paradigmatic Issues:
+A Priori - You must decide the rules of a game before playing the game; if we’re applying this analogy to debate, you must evaluate theory before you can move to case. In this case, however, the analogy dictates that you must first evaluate this meta theory shell to see if the Neg’s theory shells are abusive, and so you layer this meta theory shell above everything else.
+Drop The Debater - Vote against the Neg to disincentive future abuse and create a more fair debate space.
+(Reverse Voter Issues) RVI’s Bad - If our opponents are just good at responding to theory, it allows them to just commit as many abuses as they please since they’ll always be able to just win off the theory shell that was supposed to call out THEIR wrongdoing. As such, even if we lose on the meta-theory shell, don’t let our opponents gain ground on it and just drop it from the round.
+
+A2 “PMR Has Infinite Golden Turns To Neg Block Theory” - Look to 1st Standard; the MG has to still catch all Neg offense and refute it in some way. Even one shell/part of a shell dropped can be collapsed to order to win the round. The “Aff Golden Turn” Argument only works in a world where Neg has to make new arguments in the Block, which if the MG drops arguments, doesn’t happen. So our 1st Standard still exists.
+
+A2 “LOC Theory > MG Theory” - Our warrant on Reciprocity still stands, which still links into why Theory is Neg-skewed, giving us a way to still link into the “Fairness” voter. Second, MG Theory can be responded to by the MO and LOR, but LOC Theory has to be responded to by the MG specifically because otherwise the Neg can collapse to any dropped points in Neg Block.
+
+A2 “No violation — Aff has 13 minutes to respond” - This is misleading; the internal link to the PMR being able to respond is through the MG’s countering of all Neg offense; the point is that it’s infeasible and it creates too much of a hinge on the MG, allowing the Neg to simply flood the LOC with theory shells and collapse to anything dropped.
+
+A2 “It’s [LOC] the most logical and most fair place to run it because it's the first constructive speech Neg has access to.” - We’re not saying take away Neg’s ability to run Theory, but timing matters. MO Theory can be responded to in the PMR since it’s new points in the Neg Block, giving the Aff a chance to respond to any claims made by the Neg Block’s Theory. On the other hand, if one point gets dropped by the MG, then the PMR can’t extend anything because of POO.
+
+A2 “Reciprocity Turn: Aff already has reciprocity—they get the last speech (PMR), which allows them to crystallize and reframe any theory debate. The 1NC is necessary to even the playing field.” - Two main things: One, the stats that we introduce go dropped, so warrants cleanly extend from our side, meaning we still have proof of needing reciprocity on Aff. Second, the PMR’s last speech ability, HINGES ON THE MG. The reason why 1NC Theory is so abusive is because the MG speech becomes the deciding factor of the round in a way that unfairly benefits Neg. Relink to the Reciprocity and Strat Skew Standard, we win both.
+
+A2 “Meta Theory is Self-Defeating: They say ‘you must evaluate meta theory before all other shells’ but if you accept that premise, then you must also accept that meta-meta-theory is a valid strategy - Infinite Regression” - The Neg gives you no reason why THIS SPECIFIC SHELL leads to the regression loop that they define. Our meta-theory is bounded and clearly defined, outlining a very specific abuse of Theory in the round. Just as Theory exists to check back against case abuse, meta-theory exists to check back against theory abuse. Turn this idea/standard, if you think that meta-theory shouldn’t exist because it leads to infinite regression, then we also shouldn’t have theory, because that leads to meta-theory; we shouldn’t have case, because that leads to theory.
+
+A2 “Drop the Argument, Not the Debater” - Link into Time Skew for Standards (we spent so much time on the shell just for them to brush it off with this response). Go back into Fairness because they can be abusive and then just have the argument dropped to create a consistent time skew.
+
+A2 “RVI’s Good” - Neg wants to be able to win on theory and block any attempt to call out their abusive use of it. That’s like cheating at a game and then saying “you can’t penalize me because I’m really good at cheating.” If we allow an RVI, it just rewards teams who abuse theory better.
+
+A2 “Meta theory is NOT A Priori” - You absolutely must evaluate the rules of the game before the content of the game. That’s why theory comes before case. And this is meta-theory—it’s the rule about what kind of theory is fair. That must come first or we allow bad strat to shape the rest of the round.
+
+A2 “No Depth/Breadth of Education” - First of all, the point of Theory is to check back against abuse, not maximize education, so don’t give a ballot to an education voter. Secondly, Fairness is the prerequisite to Education, as there’s no education in a round that has no fairness in place. The ability to have prep, have each side present their case, raise POI’s, and have clash are all outlined in the PROCEDURAL RULES OF DEBATE. Those rules make debate fair and therefore allow for ideas to be shared in a positive manner, creating education.
+
+
+More stuff to run: https://www.vbidebate.com/vbriefly/2014/03/14/20143answering-common-theory-spikes-part-ii
+
+Other stuff:
+https://www.vbidebate.com/vbriefly/2014/12/30/5-arguments-debaters-love-but-that-really-make-no-sense-by-anne-marie-hwang-and-noah-simon
+
+Let’s write Presume Aff and Presume Neg!!!
+
+
