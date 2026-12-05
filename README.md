@@ -1,5 +1,11 @@
 # KDS — Kantian Debate Society
 
+**[Open the live debate training platform](https://kantian-debate-society.goldenbaychess.workers.dev/)**
+
+The production app runs on Cloudflare Workers because its AI generation, motion library, evidence
+tools, and saved data depend on Worker, D1, and KV services. The GitHub Pages address forwards to
+the complete production deployment.
+
 A content-to-practice pipeline for Parliamentary and Congressional debate. The core feature is
 turning real debate footage (YouTube) into typed **refutation / flowing / round-vision drills**. See
 the full build plan referenced in the project notes.
